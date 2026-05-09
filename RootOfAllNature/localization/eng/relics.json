@@ -1,0 +1,8 @@
+{
+  "ROOTOFALLNATURE-GILDED_VINE.description": "Gain [blue]{GoldScaling:diff()}%[/blue] additional [gold]Gold[/gold] at the end of combat.",
+  "ROOTOFALLNATURE-GILDED_VINE.flavor": "A vine of pure gold, grown from the forest of greed.",
+  "ROOTOFALLNATURE-GILDED_VINE.title": "Gilded Vine",
+  "ROOTOFALLNATURE-VINES_OF_GREED.description": "Gain [gold]140%[/gold] additional gold at the end of combat.\nGain [blue]5[/blue] gold per turn.",
+  "ROOTOFALLNATURE-VINES_OF_GREED.flavor": "A collection of golden vines bound by endless greed.",
+  "ROOTOFALLNATURE-VINES_OF_GREED.title": "Vines Of Greed"
+}
