@@ -7,6 +7,6 @@ namespace RootOfAllNature.RootOfAllNatureCode.Powers;
 
 public class ThornyRoseTempPower : TemporaryThornsPower
 {
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<ThornsPower>(), HoverTipFactory.FromCard<BrambleWall>()];
-    public override AbstractModel OriginModel => ModelDb.Card<BrambleWall>();
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<ThornsPower>(), HoverTipFactory.FromCard<ThornyRose>()];
+    public override AbstractModel OriginModel => ModelDb.Card<ThornyRose>();
 }

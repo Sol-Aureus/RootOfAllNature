@@ -23,6 +23,8 @@
   "ROOTOFALLNATURE-ROOT_OF_EVIL.title": "Root of Evil",
   "ROOTOFALLNATURE-ROOT_OF_GOOD.description": "ALL [gold]Gold[/gold] consumed by [gold]Greed[/gold] is [blue]{SproutingAmount:diff()}%[/blue] more effective.",
   "ROOTOFALLNATURE-ROOT_OF_GOOD.title": "Root of Good",
+  "ROOTOFALLNATURE-THORNY_ROSE.description": "{GoldCost:diff()} [gold]Greed[/gold].\nGain {ThornsAmount:diff()} [gold]Thorns[/gold].\nDeals {ThornsAmountExtra:diff()} additional damage per {GoldInterval:diff()} [gold]Greed[/gold].",
+  "ROOTOFALLNATURE-THORNY_ROSE.title": "Thorny Rose",
   "ROOTOFALLNATURE-TEMP_COMMON.description": "",
   "ROOTOFALLNATURE-TEMP_COMMON.title": "TempCommon",
   "ROOTOFALLNATURE-TEMP_COMMON2.description": "",

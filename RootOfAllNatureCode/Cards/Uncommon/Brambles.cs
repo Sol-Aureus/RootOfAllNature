@@ -8,7 +8,6 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
 using RootOfAllNature.RootOfAllNatureCode.Cards.Abstracts;
 using RootOfAllNature.RootOfAllNatureCode.Character;
-using RootOfAllNature.RootOfAllNatureCode.Powers;
 
 namespace RootOfAllNature.RootOfAllNatureCode.Cards.Uncommon;
 
