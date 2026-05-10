@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dut7l5v2f7oxb"
-path="res://.godot/imported/map_marker_char_name.png-13d73ce60e983a4cccf48a4d0c547d9a.ctex"
+uid="uid://djac66vvwv2dw"
+path="res://.godot/imported/serene_power.png-757fc509c551a696b33474b831d04518.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://RootOfAllNature/images/charui/map_marker_char_name.png"
-dest_files=["res://.godot/imported/map_marker_char_name.png-13d73ce60e983a4cccf48a4d0c547d9a.ctex"]
+source_file="res://RootOfAllNature/images/powers/big/serene_power.png"
+dest_files=["res://.godot/imported/serene_power.png-757fc509c551a696b33474b831d04518.ctex"]
 
 [params]
 

@@ -18,7 +18,7 @@ public class RootOfAllNature : PlaceholderCharacterModel
     public override Color NameColor => Color;
     public override CharacterGender Gender => CharacterGender.Neutral;
     public override int StartingHp => 72;
-    public override int StartingGold => 33;
+    public override int StartingGold => 22;
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
@@ -58,8 +58,8 @@ public class RootOfAllNature : PlaceholderCharacterModel
     } */
     
 
-    public override string CustomIconTexturePath => "character_icon_char_name.png".CharacterUiPath();
-    public override string CustomCharacterSelectIconPath => "char_select_char_name.png".CharacterUiPath();
-    public override string CustomCharacterSelectLockedIconPath => "char_select_char_name_locked.png".CharacterUiPath();
-    public override string CustomMapMarkerPath => "map_marker_char_name.png".CharacterUiPath();
+    public override string CustomIconTexturePath => "character_icon_rootofallnature.png".CharacterUiPath();
+    public override string CustomCharacterSelectIconPath => "char_select_rootofallnature.png".CharacterUiPath();
+    public override string CustomCharacterSelectLockedIconPath => "char_select_rootofallnature_locked.png".CharacterUiPath();
+    public override string CustomMapMarkerPath => "map_marker_rootofallnature.png".CharacterUiPath();
 }

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4xesmr4jg258"
-path="res://.godot/imported/char_select_char_name_locked.png-d323c033a8897b7489eca71ccf1f439f.ctex"
+uid="uid://dochjqvs3rgqw"
+path="res://.godot/imported/char_select_rootofallnature_locked.png-bcf4839d58a52a18a6e39043fe6c02b2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://RootOfAllNature/images/charui/char_select_char_name_locked.png"
-dest_files=["res://.godot/imported/char_select_char_name_locked.png-d323c033a8897b7489eca71ccf1f439f.ctex"]
+source_file="res://RootOfAllNature/images/charui/char_select_rootofallnature_locked.png"
+dest_files=["res://.godot/imported/char_select_rootofallnature_locked.png-bcf4839d58a52a18a6e39043fe6c02b2.ctex"]
 
 [params]
 

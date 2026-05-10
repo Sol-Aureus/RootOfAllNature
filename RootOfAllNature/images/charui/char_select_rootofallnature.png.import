@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnfqehr03uh1h"
-path="res://.godot/imported/character_icon_char_name.png-1fb204f2e7107e644ce4e5f74f672fc0.ctex"
+uid="uid://d4msxpwsun5fb"
+path="res://.godot/imported/char_select_rootofallnature.png-beb4eac8ef749451941fd33bdbe8083c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://RootOfAllNature/images/charui/character_icon_char_name.png"
-dest_files=["res://.godot/imported/character_icon_char_name.png-1fb204f2e7107e644ce4e5f74f672fc0.ctex"]
+source_file="res://RootOfAllNature/images/charui/char_select_rootofallnature.png"
+dest_files=["res://.godot/imported/char_select_rootofallnature.png-beb4eac8ef749451941fd33bdbe8083c.ctex"]
 
 [params]
 
